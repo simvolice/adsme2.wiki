@@ -34,12 +34,13 @@
 + **Возврат значения в случае успеха: `{
   "code": "ok",
   "resultFromDb": {
-   
+    "n": 1,
+    "ok": 1
   }
 }`**
 + **Возврат всех возможных значений в случае ошибки: `{
   "code": "ok",
-  "resultFromDb": []
+  "resultFromDb": {}
 }`**
-+ **Что нужно передать клиенту: `{"tokenCSRF": "f51bedd4-c8c9-40a2-b0e3-6c69f071ed87", "sessionToken": "ывывы7877ывывы", "videoId": "sdfdsf787878sfdsf"}`**
++ **Что нужно передать клиенту: `{"tokenCSRF": "f51bedd4-c8c9-40a2-b0e3-6c69f071ed87", "sessionToken": "sdfsd4545sfdfs", "videoId": "sdfdsf787878sfdsf"}`**
 + **Описание запроса: Нет особенностей**
