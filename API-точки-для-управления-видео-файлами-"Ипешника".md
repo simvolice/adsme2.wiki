@@ -14,9 +14,15 @@
 + **Адрес API точки: "/getallvideos"**
 + **Возврат значения в случае успеха: `{
   "code": "ok",
-  "resultFromDb": {
-   [массив видео]
-  }
+  "resultFromDb": [
+    {
+      "_id": "58a9d72567dea51084812f42",
+      "originalFileName": "demo",
+      "mpdOutputFile": "http://localhost:3000/mpddirectory/BHzntw/output85709.mpd",
+      "mp4OutputFile": "http://localhost:3000/mpddirectory/BHzntw/output85709_dashinit.mp4",
+      "userId": "58a9d64c67dea51084812f41"
+    }
+  ]
 }`**
 + **Возврат всех возможных значений в случае ошибки: `{
   "code": "ok",
