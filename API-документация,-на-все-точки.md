@@ -99,3 +99,20 @@
   }
 }`**
 + **Описание запроса: Здесь надо передать "activateToken", который должен был быть сохранен из роута "/resetpass"**
+
+
+### Название API точки: "Вход пользователя в системе"
+
++ **Метод запроса: "POST"**
++ **Адрес API точки: "/login"**
++ **Возврат значения в случае успеха: `{"code": "ok", "sessionToken": "gfdgdfg45454dfgdfg4545", "role": "рольПользователя"}`**
++ **Возврат всех возможных значений в случае ошибки: `{"code": "emailWrongRegExp"}, {"code": "passWrongRegExp"}, {"code": "noCsrfToken"}, {"code": "activateEmailError"}, {"code": "passWrong"}`**
++ **Что нужно передать клиенту: `{
+  "tokenCSRF": "f51bedd4-c8c9-40a2-b0e3-6c69f071ed87",
+   "email": "simvolice@gmail.com",
+    "pass": "1989aaaAAA@@@"
+}`**
++ **Описание запроса: Здесь вернется "sessionToken" и "role", их надо сохранить и потом передавать где будет требоваться**
+
+
+
