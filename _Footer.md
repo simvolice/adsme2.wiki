@@ -1,1 +1,1 @@
-Copyright 
+© ИП "EFFLIFE",2017
