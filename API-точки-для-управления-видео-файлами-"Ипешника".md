@@ -63,7 +63,9 @@
     {
       "originalFileName": "Имя видео файла",
       "amountResult": "Стоимость в тенге",
-      "dateOfShowVideo": "Дата когда, оно было запланировано к показу"
+      "dateOfShowVideo": "Дата когда, оно было запланировано к показу",
+"statusOfPlayToEnd": 1
+
     }
   ]
 }`**
